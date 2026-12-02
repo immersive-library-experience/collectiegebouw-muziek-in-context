@@ -10,6 +10,8 @@
     "openingPeriod": "1967-2010",
     "oscPort": "7401",
     "select": "lift",
+    "dwaal": "true",
+    "dwaalNote": "dwaal = Fonos' 'dwaal verder' (Titus 27-11-2026: aan op de Fonos-wand): rond het opgetilde werk komen de verwante werken hangen, elk met een woord waarom; eerst de echo-ringen, dan poppen ze eruit. Een tik op een satelliet maakt die het midden, een tik op de wand sluit de zwerm. false = uit.",
     "articleBrowser": "true",
     "articleBrowserIdle": "120",
     "articleBrowserNote": "een krantenartikel wordt in zijn geheel gelezen op Delpher zelf, in een eigen venster over de wand (KB-doorlink, alleen kb.nl/delpher.nl, geen downloads, sluit na articleBrowserIdle seconden zonder bediening); false = systeembrowser.",

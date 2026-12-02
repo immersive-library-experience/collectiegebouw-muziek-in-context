@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Shared by the CollectionKit tool programs: JSON exactly as Python's json module writes it
+       (PyJson, so files the tools used to write in Python stay byte-identical), the repository
+       root for tools that work on files inside it (Repo), and the console's code pages given back
+       at the end of a run (ConsoleCodePages). -->
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="PyJson.fs" />
+    <Compile Include="Repo.fs" />
+    <Compile Include="ConsoleCodePages.fs" />
+  </ItemGroup>
+
+</Project>

@@ -3,4 +3,8 @@
     <Project Path="importers/CollectionKit.Import.Delpher/CollectionKit.Import.Delpher.csproj" />
     <Project Path="importers/CollectionKit.Import.MusicNews/CollectionKit.Import.MusicNews.csproj" />
   </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/BeeldEnGeluid.Tools/BeeldEnGeluid.Tools.fsproj" />
+    <Project Path="tools/CollectionKit.Tools.Common/CollectionKit.Tools.Common.fsproj" />
+  </Folder>
 </Solution>

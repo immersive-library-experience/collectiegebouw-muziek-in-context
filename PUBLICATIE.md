@@ -1,18 +1,14 @@
 # Inhoud van deze publicatie
 
-Gepubliceerd op 2026-11-19 uit de privé-ontwikkelrepository (CollectionKit, commit `4ccba17370`), als momentopname
+Gepubliceerd op 2026-12-02 uit de privé-ontwikkelrepository (CollectionKit, commit `4988c06c9c`), als momentopname
 zonder geschiedenis. Werk in uitvoering staat op `next`; `main` volgt bij de mijlpalen.
 
 - `importers/CollectionKit.Import.Delpher` (3 bestanden)
 - `importers/CollectionKit.Import.MusicNews` (2 bestanden)
 - `profiles/beeldengeluid` (3 bestanden)
-- `tools/check_bundle_ids.py`
+- `tools/BeeldEnGeluid.Tools` (10 bestanden)
+- `tools/CollectionKit.Tools.Common` (4 bestanden)
 - `tools/delpher_paper_titles.py`
-- `tools/delpher_pick.py`
-- `tools/discogs_keys.py`
-- `tools/hoes_koppelingen.py`
-- `tools/musicbrainz_keys.py`
-- `tools/muziekweb_keys.py`
 
 ## Bouwen
 

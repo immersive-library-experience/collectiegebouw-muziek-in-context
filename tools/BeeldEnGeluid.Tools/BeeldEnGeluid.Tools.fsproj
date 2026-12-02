@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- bg-tools: the Beeld & Geluid tools that were Python scripts (tools/*.py), as one program with a
+       subcommand per former script: musicbrainz-keys, discogs-keys and muziekweb-keys (with their shared
+       helpers in AlbumKeys.fs), delpher-pick, hoes-koppelingen and check-bundle-ids. Started with dotnet run
+       on this project (Release), or as the built tools/BeeldEnGeluid.Tools/bin/Release/net10.0/bg-tools,
+       followed by the subcommand and its arguments; Program.fs has the exact command lines. -->
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>bg-tools</AssemblyName>
+    <RootNamespace>BeeldEnGeluid.Tools</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="AlbumKeys.fs" />
+    <Compile Include="MusicbrainzKeys.fs" />
+    <Compile Include="DiscogsKeys.fs" />
+    <Compile Include="MuziekwebKeys.fs" />
+    <Compile Include="DelpherPick.fs" />
+    <Compile Include="HoesKoppelingen.fs" />
+    <Compile Include="CheckBundleIds.fs" />
+    <Compile Include="Koppelingen.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- the help of a key tool is the '//' header of its source file, as when it was a script (AlbumKeys.parseArgs) -->
+    <EmbeddedResource Include="MusicbrainzKeys.fs;DiscogsKeys.fs;MuziekwebKeys.fs" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ClosedXML" Version="0.105.1" />
+    <PackageReference Include="SkiaSharp" Version="2.88.9" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CollectionKit.Tools.Common\CollectionKit.Tools.Common.fsproj" />
+  </ItemGroup>
+
+</Project>
